@@ -2,7 +2,7 @@
 
 A single-file digital clock with timezone selector. Built with vanilla HTML, CSS, and JavaScript — no dependencies.
 
-[Live Demo](https://div10000.github.io/multi-zone-digital-clock) 
+[Live Demo](https://div10000.github.io/multi-zone-digital-clock/clock.html) 
 
 ### **Features**
 - **HH:MM:SS** display in one line, same color
